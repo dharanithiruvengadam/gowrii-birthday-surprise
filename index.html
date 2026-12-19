@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Gowrii ♡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- GIFT OPENING SCREEN -->
+<section id="gift-screen">
+    <p class="small-heading">A LITTLE SURPRISE FOR YOU</p>
+
+    <h2>Something Special Awaits...</h2>
+
+    <div id="gift-box" onclick="openGift()">
+        <div class="gift-lid"></div>
+        <div class="gift-body">
+            <div class="gift-ribbon"></div>
+        </div>
+        <p>TAP TO OPEN 🎁</p>
+    </div>
+
+    <div id="birthday-letter">
+        <h1>Happy Birthday!</h1>
+        <h2>My Sister, My Soulmate ❤️</h2>
+        <p>Not by blood, but connected by heart.</p>
+
+        <button id="enter-world" onclick="enterWorld()">
+            ENTER OUR LITTLE WORLD ✨
+        </button>
+    </div>
+</section>
+
+
+
+<!-- Welcome Section -->
+<main class="welcome" id="home">
+
+    <div class="welcome-sparkles">✦ ✧ ✨ ✧ ✦</div>
+
+    <p class="small-heading">
+        A SPECIAL DAY • A SPECIAL SOUL
+    </p>
+
+    <h1>
+        Happiee Burthdayyyy
+        <br>
+        <span>My StressBuster ♡</span>
+    </h1>
+
+    <div class="gold-line"></div>
+
+    <p class="subtitle">
+        Five years of friendship,<br>
+        a million memories, and forever to go.
+    </p>
+
+    <p class="special-message">
+        To my favourite human, my happiness<br>
+        and my forever gossip partner! ❤️
+    </p>
+
+    <button id="enterBtn">
+        ENTER OUR LITTLE WORLD ✨
+    </button>
+
+    <p class="bottom-text">
+        Made with endless love, just for you.
+    </p>
+
+</main>
+
+<!-- SPECIAL APPRECIATION PAGE -->
+<section id="appreciation" style="display:none;">
+
+    <p class="small-heading">A LITTLE SOMETHING FROM MY HEART</p>
+
+    <h2>Dear Gowrii, ❤️</h2>
+
+    <div class="quote-container">
+        <h1 id="special-quote">
+            You're not just my best friend,
+            you're my soulmate.
+        </h1>
+    </div>
+
+    <p class="quote-count" id="quote-count">1 / 6</p>
+
+    <button id="next-quote" onclick="nextQuote()">
+        NEXT ✨
+    </button>
+
+</section>
+
+<!-- ARE YOU READY PAGE -->
+<section id="ready-page" style="display:none;">
+
+    <p class="small-heading">ONE MORE LITTLE SURPRISE</p>
+
+    <div class="question-mark">❔</div>
+
+    <h1>Are You Ready?</h1>
+
+    <p>
+        I have something special waiting for you,
+        my favourite girl! ❤️
+    </p>
+
+    <button id="ready-btn" onclick="showSurprise()">
+        YESSS! I'M READY 🥹
+    </button>
+
+</section>
+
+<!-- HERE COMES YOUR SURPRISE PAGE -->
+<section id="surprise-page" style="display:none;">
+
+    <p class="small-heading">MADE WITH SO MUCH LOVE</p>
+
+    <div class="surprise-icon">🎁</div>
+
+    <h1>Here Comes Your Surprise!</h1>
+
+    <p>Six little memories, countless reasons to smile. ❤️</p>
+
+    <button onclick="openMemories()">
+        OPEN YOUR SURPRISE 💝
+    </button>
+
+</section>
+
+
+<section class="memories" id="memories" style="display: none;">
+
+
+  <div class="memory-slideshow">
+
+    <p id="photo-count">PHOTO 1 OF 6</p>
+
+    <div class="memory-card">
+
+        <img id="memory-photo"
+             src="images/memory1.jpg"
+             alt="Our gossip and fun day">
+
+        <h3 id="memory-title">
+            A Day Full of Gossips & Giggles
+        </h3>
+
+        <p id="memory-caption">
+            Some days are just too special to forget! Endless gossip, silly talks, non-stop fun and so many pictures. If I could relive one day, this would definitely be one of them! ❤️
+        </p>
+
+    </div>
+    <div id="photo-dots" class="photo-dots"></div>
+
+    <div class="slideshow-controls">
+
+        <button id="prevPhoto" onclick="changePhoto(-1)">
+            ← PREVIOUS
+        </button>
+
+        <button id="nextPhoto" onclick="changePhoto(1)">
+            NEXT SURPRISE ✨
+        </button>
+
+    </div>
+
+</div>
+
+
+</section>
+
+
+<section class="quiz-section" id="quiz" style="display: none;">
+    <p class="small-heading">A LITTLE CHALLENGE FOR YOU</p>
+
+    <h2>How Well Do You Know <span>Us?</span> 😂</h2>
+
+    <p class="memory-intro">
+        Hey Gowrii! Let's see how much you remember about our crazy friendship!
+    </p>
+
+    <div class="quiz-box">
+        <p id="question-number">QUESTION 1 OF 10</p>
+
+        <h3 id="question">What's Gowrii's favourite activity?</h3>
+
+        <div id="options"></div>
+
+        <p id="quiz-result"></p>
+
+        <button id="nextBtn" onclick="nextQuestion()">
+            NEXT QUESTION ✨
+        </button>
+    </div>
+</section>
+
+<section id="emotional-letter" style="display:none;">
+
+    <p class="small-heading">A LETTER FROM MY HEART</p>
+
+    <h1>To My Forever Person ❤️</h1>
+
+    <p>
+        Gowrii, you're one of the most beautiful souls
+        I've ever met. Thank you for being my happiness,
+        my stressbuster and my forever gossip partner.
+        Five years with you have given me memories
+        I'll cherish forever. No matter where life takes us,
+        you'll always have a special place in my heart.
+        Love you so much, my girl! 🥹❤️
+    </p>
+
+    <button onclick="showThankYou()">
+        ONE LAST SURPRISE ✨
+    </button>
+
+</section>
+
+<!-- FINAL THANK YOU PAGE -->
+<section id="thank-you" style="display:none;">
+
+    <p class="small-heading">A LITTLE PROMISE FOREVER</p>
+
+    <div class="thankyou-heart">💛</div>
+
+    <h1>Thank You, My gurll!</h1>
+
+    <p>
+        Thank you for being my neighbour,
+        my best friend, my stressbuster
+        and my safe place.
+
+        Thank you for every laugh,
+        every gossip, every silly fight
+        and every beautiful memory.
+
+        I hope this year brings you
+        endless happiness and everything
+        your heart wishes for.
+
+        Stay the same crazy girl forever!
+
+        Love you always, Thangoo! 🥹❤️
+    </p>
+
+    <h2>Forever Us. ♡</h2>
+
+    <p class="final-wish">HAPPIEST BIRTHDAY, GOWRII!</p>
+
+</section>
+<p class="final-wish">HAPPIEST BIRTHDAY, GOWRII!</p>
+
+<button onclick="replayWebsite()" id="replay-btn">
+    RELIVE OUR MEMORIES ↻
+</button>
+
+   
+<!-- BACKGROUND MUSIC -->
+<audio id="birthday-music" loop>
+    <source src="audio/birthday-music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-toggle" onclick="toggleMusic()">
+    🎵 PLAY MUSIC
+</button>
+<script src="script.js"></script>
+</body>
+</html>
